@@ -1,0 +1,21 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node.js dependencies and build output
+node_modules/
+dist/
+
+# Environment files (keep the example template)
+.env
+.env.*
+!.env.example
+
+# Local database files and vector-store data
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+chroma_db/
