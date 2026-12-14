@@ -6,3 +6,4 @@ chromadb>=1.5.9,<2.0.0
 sentence-transformers>=3.4,<6.0
 python-dotenv
 ibm-watsonx-ai==1.9.2
+gunicorn
