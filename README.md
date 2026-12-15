@@ -358,4 +358,15 @@ npm install
 npm run dev
 ```
 
-Do not commit `.env`, virtual environments, `node_modules`, API keys, or secrets.
+Output:
+
+<img width="1353" height="636" alt="Screenshot 2026-12-14 222553" src="https://github.com/user-attachments/assets/354e0c22-833b-4c6b-abdf-3e3932f61b3c" />
+
+<img width="1333" height="635" alt="Screenshot 2026-12-14 222722" src="https://github.com/user-attachments/assets/01b14007-8652-455f-90ad-db81fef7fab7" />
+
+
+<img width="1313" height="550" alt="Screenshot 2026-12-14 222905" src="https://github.com/user-attachments/assets/5cf869cd-8b86-48cc-91c2-93bf0df6c323" />
+
+
+<img width="1319" height="456" alt="Screenshot 2026-12-14 223038" src="https://github.com/user-attachments/assets/00db29e5-7887-41ec-9c5d-064b42da1ec7" />
+
